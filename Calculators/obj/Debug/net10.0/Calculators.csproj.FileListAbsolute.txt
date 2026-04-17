@@ -1,0 +1,11 @@
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/bin/Debug/net10.0/Calculators.deps.json
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/bin/Debug/net10.0/Calculators.dll
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/bin/Debug/net10.0/Calculators.pdb
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/obj/Debug/net10.0/Calculators.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/obj/Debug/net10.0/Calculators.AssemblyInfoInputs.cache
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/obj/Debug/net10.0/Calculators.AssemblyInfo.cs
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/obj/Debug/net10.0/Calculators.csproj.CoreCompileInputs.cache
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/obj/Debug/net10.0/Calculators.dll
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/obj/Debug/net10.0/refint/Calculators.dll
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/obj/Debug/net10.0/Calculators.pdb
+/Users/nhletelo/Documents/Exercise1Tests/Calculators/obj/Debug/net10.0/ref/Calculators.dll
